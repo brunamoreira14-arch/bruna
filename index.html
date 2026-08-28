@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prime Imóveis - Encontre sua Casa dos Sonhos</title>
+  <title>Luxe Imóveis - Encontre seu Novo Lar</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <!-- Header / Navegação -->
   <header class="navbar">
-    <div class="logo">Prime<span>Imóveis</span></div>
+    <div class="logo">Luxe<span>Imóveis</span></div>
     <nav>
       <ul>
         <li><a href="#home">Início</a></li>
@@ -23,8 +23,8 @@
   <!-- Hero Section -->
   <section id="home" class="hero">
     <div class="hero-content">
-      <h1>Encontre o lugar perfeito para morar</h1>
-      <p>As melhores casas e apartamentos nas melhores localizações.</p>
+      <h1>Viva em um espaço que combina com você</h1>
+      <p>Seleção exclusiva de casas modernas e coberturas nas melhores regiões.</p>
       
       <!-- Buscador com filtros -->
       <div class="search-box">
@@ -33,7 +33,7 @@
           <option value="casa">Casa</option>
           <option value="apartamento">Apartamento</option>
         </select>
-        <input type="text" id="search-input" placeholder="Digite uma cidade ou bairro...">
+        <input type="text" id="search-input" placeholder="Busque por bairro, cidade ou estado...">
         <button onclick="filterProperties()">Buscar</button>
       </div>
     </div>
@@ -41,55 +41,55 @@
 
   <!-- Listagem de Imóveis -->
   <section id="imoveis" class="container">
-    <h2>Imóveis em Destaque</h2>
+    <h2>Lançamentos Recentes</h2>
     <div class="grid-imoveis" id="property-grid">
       
       <!-- Card 1 -->
-      <div class="card" data-type="casa">
-        <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=600&q=80" alt="Casa Moderna">
+      <div class="card" data-type="apartamento">
+        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80" alt="Cobertura Duplex">
         <div class="card-content">
-          <span class="tag">Casa</span>
-          <h3>Casa Moderna com Piscina</h3>
-          <p class="location">São Paulo, SP</p>
-          <p class="price">R$ 1.200.000</p>
+          <span class="tag">Apartamento</span>
+          <h3 style="margin: 0 0 8px 0;">Cobertura Duplex com Vista Mar</h3>
+          <p class="location">Florianópolis, SC</p>
+          <p class="price">R$ 1.950.000</p>
           <ul class="details">
-            <li>3 Quartos</li>
-            <li>2 Banheiros</li>
-            <li>200m²</li>
+            <li>3 Suítes</li>
+            <li>3 Banheiros</li>
+            <li>180m²</li>
           </ul>
           <button class="btn-detalhes">Ver Detalhes</button>
         </div>
       </div>
 
       <!-- Card 2 -->
-      <div class="card" data-type="apartamento">
-        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=600&q=80" alt="Apartamento">
+      <div class="card" data-type="casa">
+        <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=600&q=80" alt="Casa Minimalista">
         <div class="card-content">
-          <span class="tag">Apartamento</span>
-          <h3>Apartamento Alto Padrão</h3>
-          <p class="location">Rio de Janeiro, RJ</p>
-          <p class="price">R$ 850.000</p>
+          <span class="tag">Casa</span>
+          <h3 style="margin: 0 0 8px 0;">Casa Minimalista Integrada</h3>
+          <p class="location">Campinas, SP</p>
+          <p class="price">R$ 3.100.000</p>
           <ul class="details">
-            <li>2 Quartos</li>
-            <li>1 Banheiro</li>
-            <li>85m²</li>
+            <li>4 Quartos</li>
+            <li>5 Banheiros</li>
+            <li>380m²</li>
           </ul>
           <button class="btn-detalhes">Ver Detalhes</button>
         </div>
       </div>
 
       <!-- Card 3 -->
-      <div class="card" data-type="casa">
-        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=600&q=80" alt="Mansão">
+      <div class="card" data-type="apartamento">
+        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=600&q=80" alt="Loft Urbano">
         <div class="card-content">
-          <span class="tag">Casa</span>
-          <h3>Mansão em Condomínio</h3>
-          <p class="location">Curitiba, PR</p>
-          <p class="price">R$ 2.500.000</p>
+          <span class="tag">Apartamento</span>
+          <h3 style="margin: 0 0 8px 0;">Studio Moderno e Mobiliado</h3>
+          <p class="location">Belo Horizonte, MG</p>
+          <p class="price">R$ 620.000</p>
           <ul class="details">
-            <li>4 Quartos</li>
-            <li>4 Banheiros</li>
-            <li>450m²</li>
+            <li>1 Quarto</li>
+            <li>1 Banheiro</li>
+            <li>55m²</li>
           </ul>
           <button class="btn-detalhes">Ver Detalhes</button>
         </div>
@@ -100,18 +100,136 @@
 
   <!-- Seção de Contato -->
   <section id="contato" class="contact-section">
-    <h2>Fale Conosco</h2>
+    <h2>Agende uma Visita</h2>
     <form class="contact-form" onsubmit="handleSubmit(event)">
-      <input type="text" placeholder="Seu Nome" required>
-      <input type="email" placeholder="Seu E-mail" required>
-      <textarea placeholder="Tenho interesse em um imóvel..." rows="4" required></textarea>
+      <input type="text" placeholder="Nome Completo" required>
+      <input type="email" placeholder="E-mail de Contato" required>
+      <textarea placeholder="Qual imóvel despertou seu interesse?" rows="4" required></textarea>
       <button type="submit">Enviar Mensagem</button>
     </form>
   </section>
 
   <!-- Rodapé -->
   <footer>
-    <p>&copy; 2026 Prime Imóveis. Todos os direitos reservados.</p>
+    <p>&copy; 2026 Luxe Imóveis. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxe Imóveis - Encontre seu Novo Lar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navegação -->
+  <header class="navbar">
+    <div class="logo">Luxe<span>Imóveis</span></div>
+    <nav>
+      <ul>
+        <li><a href="#home">Início</a></li>
+        <li><a href="#imoveis">Imóveis</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Viva em um espaço que combina com você</h1>
+      <p>Seleção exclusiva de casas modernas e coberturas nas melhores regiões.</p>
+      
+      <!-- Buscador com filtros -->
+      <div class="search-box">
+        <select id="type-filter">
+          <option value="todos">Todos os Tipos</option>
+          <option value="casa">Casa</option>
+          <option value="apartamento">Apartamento</option>
+        </select>
+        <input type="text" id="search-input" placeholder="Busque por bairro, cidade ou estado...">
+        <button onclick="filterProperties()">Buscar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Listagem de Imóveis -->
+  <section id="imoveis" class="container">
+    <h2>Lançamentos Recentes</h2>
+    <div class="grid-imoveis" id="property-grid">
+      
+      <!-- Card 1 -->
+      <div class="card" data-type="apartamento">
+        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80" alt="Cobertura Duplex">
+        <div class="card-content">
+          <span class="tag">Apartamento</span>
+          <h3 style="margin: 0 0 8px 0;">Cobertura Duplex com Vista Mar</h3>
+          <p class="location">Florianópolis, SC</p>
+          <p class="price">R$ 1.950.000</p>
+          <ul class="details">
+            <li>3 Suítes</li>
+            <li>3 Banheiros</li>
+            <li>180m²</li>
+          </ul>
+          <button class="btn-detalhes">Ver Detalhes</button>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card" data-type="casa">
+        <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=600&q=80" alt="Casa Minimalista">
+        <div class="card-content">
+          <span class="tag">Casa</span>
+          <h3 style="margin: 0 0 8px 0;">Casa Minimalista Integrada</h3>
+          <p class="location">Campinas, SP</p>
+          <p class="price">R$ 3.100.000</p>
+          <ul class="details">
+            <li>4 Quartos</li>
+            <li>5 Banheiros</li>
+            <li>380m²</li>
+          </ul>
+          <button class="btn-detalhes">Ver Detalhes</button>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card" data-type="apartamento">
+        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=600&q=80" alt="Loft Urbano">
+        <div class="card-content">
+          <span class="tag">Apartamento</span>
+          <h3 style="margin: 0 0 8px 0;">Studio Moderno e Mobiliado</h3>
+          <p class="location">Belo Horizonte, MG</p>
+          <p class="price">R$ 620.000</p>
+          <ul class="details">
+            <li>1 Quarto</li>
+            <li>1 Banheiro</li>
+            <li>55m²</li>
+          </ul>
+          <button class="btn-detalhes">Ver Detalhes</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Seção de Contato -->
+  <section id="contato" class="contact-section">
+    <h2>Agende uma Visita</h2>
+    <form class="contact-form" onsubmit="handleSubmit(event)">
+      <input type="text" placeholder="Nome Completo" required>
+      <input type="email" placeholder="E-mail de Contato" required>
+      <textarea placeholder="Qual imóvel despertou seu interesse?" rows="4" required></textarea>
+      <button type="submit">Enviar Mensagem</button>
+    </form>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>&copy; 2026 Luxe Imóveis. Todos os direitos reservados.</p>
   </footer>
 
   <script src="script.js"></script>
